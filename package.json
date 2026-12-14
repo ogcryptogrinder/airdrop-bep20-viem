@@ -1,0 +1,39 @@
+{
+  "name": "airdrop-bep20-viem",
+  "version": "1.0.0",
+  "description": "Airdrop a BEP20 token on BSC testnet with viem, two ways: one transfer per wallet and a multisend contract, with gas measured from receipts",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Sanket (https://github.com/ogcryptogrinder)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ogcryptogrinder/airdrop-bep20-viem.git"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "budget": "tsx scripts/00-budget.ts",
+    "deploy": "tsx scripts/01-deploy.ts",
+    "recipients": "tsx scripts/02-recipients.ts",
+    "loop": "tsx scripts/03-loop.ts",
+    "approve": "tsx scripts/04-approve.ts",
+    "multisend": "tsx scripts/05-multisend.ts",
+    "batch-size": "tsx scripts/06-batch-size.ts",
+    "second-pass": "tsx scripts/07-second-pass.ts",
+    "short-allowance": "tsx scripts/08-short-allowance.ts",
+    "report": "tsx scripts/09-report.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.6.1",
+    "solc": "0.8.39",
+    "viem": "2.58.13"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2"
+  }
+}
