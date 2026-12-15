@@ -4,7 +4,7 @@ TypeScript scripts with [viem](https://viem.sh) that airdrop a BEP20 token to ma
 
 Testnet only. Every script talks to BSC testnet and nothing here touches mainnet. Use a throwaway wallet, never one that holds real funds.
 
-Step-by-step tutorial: "Airdropping a BEP20 token with viem: one transfer per wallet vs a multisend, measured", dev.to article (link added after publishing)
+Step-by-step tutorial: [Airdropping a BEP20 token with viem: one transfer per wallet vs a multisend, measured](https://dev.to/sankettt/airdropping-a-bep20-token-with-viem-one-transfer-per-wallet-vs-a-multisend-measured-4h6j) (dev.to)
 
 ## What it handles
 
